@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Mon Hifz</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#12493F"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mon Hifz"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf7f0;--card:#fff;--ink:#22302c;--mut:#7b8782;--g:#12493f;--g2:#1f6f5f;--mint:#e7f1ed;--gold:#b58a2e;--goldl:#f4ebd3;--line:#d8dfdb;--red:#b0413e;--org:#d58a2b;--ok:#3e8e5a;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1a17;--card:#17251f;--ink:#e8efeb;--mut:#93a39b;--g:#0c3a32;--g2:#5fae9a;--mint:#1d3029;--gold:#d6aa4c;--goldl:#2c2815;--line:#2a3b34;--red:#e0716d;--org:#e5a04c;--ok:#6cc58a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a17;--card:#17251f;--ink:#e8efeb;--mut:#93a39b;--g:#0c3a32;--g2:#5fae9a;--mint:#1d3029;--gold:#d6aa4c;--goldl:#2c2815;--line:#2a3b34;--red:#e0716d;--org:#e5a04c;--ok:#6cc58a;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Poppins,system-ui,sans-serif}
+header{background:var(--g);color:#fff;padding:14px 16px 0;border-bottom:3px solid var(--gold)}
+h1{margin:0;font-size:19px}header small{color:#f4ebd3;font-size:11px}
+nav.t{display:flex;gap:4px;margin-top:10px}nav.t button{flex:1;background:none;border:0;color:#f4ebd3;padding:9px 4px;font:500 13px Poppins,sans-serif;border-bottom:3px solid transparent;cursor:pointer}
+nav.t button.on{color:#fff;border-color:var(--gold)}
+main{max-width:640px;margin:auto;padding:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;display:flex;gap:10px;align-items:center}
+.col{display:block}.card small{display:block;color:var(--mut);font-size:11px}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--mut);flex:none}
+.ok .dot{background:var(--ok)}.org .dot{background:var(--org)}.red .dot{background:var(--red)}
+.nav{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;text-align:center}
+.nav button,.ghost,.st button{background:var(--mint);color:var(--g2);border:1px solid var(--line);border-radius:10px;font:500 15px Poppins,sans-serif;padding:8px 14px;cursor:pointer}
+.nav b{font-size:16px}.nav small{display:block;color:var(--mut);font-size:11px}
+.qt{display:flex;justify-content:space-between;align-items:center;width:100%}.qt b{font-size:24px;color:var(--gold)}
+label{display:block;font-size:11px;color:var(--mut);margin:8px 0 0}
+input,textarea{width:100%;font:500 16px Poppins,sans-serif;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.st{display:flex;gap:6px}.st input{text-align:center}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%}
+.chk{width:100%;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:6px;font:500 13px Poppins,sans-serif;cursor:pointer;display:flex;gap:10px;align-items:center}
+.chk i{width:18px;height:18px;border:2px solid var(--mut);border-radius:5px;flex:none;display:grid;place-items:center;font-style:normal;font-size:12px;color:#fff}
+.chk.on{background:var(--mint)}.chk.on i{background:var(--ok);border-color:var(--ok)}
+.ban{background:var(--goldl);border:1px solid var(--gold);border-radius:12px;padding:10px 14px;margin-bottom:10px;font-size:12.5px}
+.h{font:700 11px Poppins,sans-serif;color:var(--gold);letter-spacing:.06em;margin:14px 0 6px}
+.gr{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}.gr div{background:var(--mint);border-radius:10px;padding:8px;text-align:center}.gr b{display:block;font-size:20px;color:var(--g2)}.gr small{color:var(--mut);font-size:10px}
+table{width:100%;border-collapse:collapse;font-size:12px}th{background:var(--g2);color:#fff;padding:6px 4px;font-size:11px}td{padding:5px 4px;text-align:center;border-bottom:1px solid var(--line)}
+.sc{overflow-x:auto}svg{width:100%;height:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.gl{stroke:var(--line);stroke-width:1}.ax{fill:var(--mut);font-size:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:8px}summary{font-weight:700;color:var(--g2);cursor:pointer}
+details ul{padding-left:18px;margin:8px 0 0}details li{margin-bottom:5px}
+.btn{background:var(--g2);color:#fff;border:0;border-radius:10px;padding:9px 14px;font:500 13px Poppins,sans-serif;margin:6px 6px 0 0;cursor:pointer}
+</style></head><body>
+<header><h1>Mon Hifz</h1><small>19 déc. 2026 – 1er juil. 2027 · 604 pages</small>
+<nav class="t"><button data-t="0">Aujourd’hui</button><button data-t="1">Suivi</button><button data-t="2">Méthode</button></nav></header>
+<main id="v"></main>
+<script>
+const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,"0");
+const iso=d=>d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());
+const pr=s=>{const a=s.split("-");return new Date(+a[0],a[1]-1,+a[2])};
+const ad=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const MO=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],WD=["dim.","lun.","mar.","mer.","jeu.","ven.","sam."];
+const fd=d=>(d.getDate()==1?"1er":d.getDate())+" "+MO[d.getMonth()],fl=d=>WD[d.getDay()]+" "+fd(d);
+const nf=x=>String(Math.round(x*10)/10).replace(".",",");
+const K0="2026-12-19",KE="2027-07-01",D0=pr(K0);
+function q(d){const k=iso(d),w=d.getDay();if(k=="2026-12-19")return 2;if(k=="2026-12-20")return 3;if(k<="2027-01-03")return w==0?2:4;if(k<="2027-06-27")return w==0?4:w==6?5:2.5;return k==KE?2:2.5}
+const DAYS=[],CT={},IDX={};let tt=0;
+for(let d=D0;iso(d)<=KE;d=ad(d,1)){const k=iso(d);IDX[k]=DAYS.length;DAYS.push(k);tt+=q(d);CT[k]=Math.min(604,Math.floor(tt+.5))}
+const SEU={"2027-01-03":47,"2027-01-31":114,"2027-02-28":199,"2027-03-28":285,"2027-04-25":371,"2027-05-30":479,"2027-06-27":565};
+const SP=[[0,0],[1,5]].concat(Object.keys(SEU).map(k=>[IDX[k],SEU[k]]),[[194,574]]);
+function se(k){const i=IDX[k];for(let j=1;j<SP.length;j++)if(i<=SP[j][0]){const a=SP[j-1],b=SP[j];return Math.round(a[1]+(b[1]-a[1])*(i-a[0])/(b[0]-a[0]))}return 574}
+const CD=["2026-12-20","2027-01-03","2027-01-14"].concat(Object.keys(SEU).slice(1),[KE]);
+function ctl(k){
+if(k=="2026-12-20")return"Contrôle de démarrage : 5 pages cumulées · ≤ 50 min par page. Au-delà, ajoute de la pré-écoute avant de toucher au quota.";
+if(k=="2027-01-03")return"CONTRÔLE MAJEUR : ≥ 47 pages (cible 57) · ≤ 35 min par page · ≤ 3 erreurs par page au sabqi · sommeil ≥ 7 h 30. Un seul critère manqué : plan réaliste.";
+if(k=="2027-01-13")return"Bac blanc de français aujourd’hui. Contrôle demain.";
+if(k=="2027-01-14")return"Lendemain du bac blanc : ta note ne chute pas de plus de 2 points par rapport à ta moyenne habituelle.";
+if(k=="2027-01-31")return"CONTRÔLE MAJEUR : ≥ 114 pages (cible 143) · test aléatoire : 10 pages validées, récitées depuis un début de verset tiré au hasard, ≤ 2 erreurs par page · manzil ≤ 30 jours · aucune chute nette aux évals de janvier.";
+if(SEU[k])return"CONTRÔLE : ≥ "+SEU[k]+" pages (cible "+CT[k]+") · même test aléatoire · manzil ≤ 30 jours."+(k=="2027-05-30"?" Planifie les épreuves de juin : chaque jour sans page nouvelle retire 2,5 à 5 pages.":"");
+if(k==KE)return"Bilan final : 604 pages validées et test aléatoire à ≤ 2 erreurs par page.";return""}
+let S={log:{}};try{S=JSON.parse(localStorage.getItem("hifz")||"")||S}catch(_){}
+const save=()=>{try{localStorage.setItem("hifz",JSON.stringify(S))}catch(_){}};
+let col=null;const TM={},dk=k=>"d"+k.replace(/-/g,"");
+function put(k){const x=S.log[k];x.t=Date.now();save();if(col){clearTimeout(TM[k]);TM[k]=setTimeout(()=>col.doc(dk(k)).set(x).catch(()=>{}),700)}}
+const P=j=>j<0||j>=DAYS.length?0:+(S.log[DAYS[j]]&&S.log[DAYS[j]].p)||0;
+function R(k){let s=0;for(let j=0;j<=IDX[k];j++)s+=P(j);return s}
+const V=(k,r)=>r>=CT[k]?"ok":r>=se(k)?"org":"red",VL={ok:"Vert",org:"Orange",red:"Rouge"};
+const clamp=()=>{const n=iso(new Date());return n<K0?K0:n>KE?KE:n};
+let cur=clamp(),tab=0;
+function stat(){const k=cur,i=IDX[k],d=pr(k);let h="";
+if(i>0){const pk=DAYS[i-1],r=R(pk),T=CT[pk],v=V(pk,r);h+=`<div class="card ${v}"><span class="dot"></span><div><b>Fin d’hier : ${nf(r)} / ${T} pages · ${VL[v]}</b><small>écart ${r-T>=0?"+":""}${nf(r-T)} · seuil rouge ${se(pk)}</small></div></div>`}
+const mo=ad(d,-((d.getDay()+6)%7));let pl=0,dn=0;for(let j=0;j<7;j++){const x=ad(mo,j);if(IDX[iso(x)]!=null){pl+=q(x);dn+=P(IDX[iso(x)])}}
+const a=P(i-1)+P(i-2)+P(i-3),b=P(i-4)+P(i-5)+P(i-6)+P(i-7);let va=0;for(let j=0;j<=i-7;j++)va+=P(j);
+h+=`<div class="gr"><div><b>${nf(dn)}/${nf(pl)}</b><small>pages cette semaine</small></div><div><b>${nf(a+b)}</b><small>sabqi : matin ${nf(a)} · soir ${nf(b)}</small></div><div><b>${Math.ceil(va/30)}</b><small>manzil (pages validées ${nf(va)} ÷ 30)</small></div></div>`;
+const nx=CD.find(c=>c>=k);if(nx)h+=`<div class="card"><div><b>Prochain contrôle : ${fl(pr(nx))}</b><small>dans ${IDX[nx]-i} jour${IDX[nx]-i>1?"s":""}</small></div></div>`;return h}
+function today(){const k=cur,d=pr(k),e=S.log[k]||{},c=e.c||[0,0,0,0,0],qq=q(d),b=ctl(k);
+const v=x=>x==null?"":x;
+const L=["Sabaq · pages nouvelles apprises","Sabqi · révision des 7 derniers jours","Manzil · révision de l’ancien","Ancrage du soir · récitation avant de dormir","Pré-écoute des pages de demain"];
+return`<div class="nav"><button data-a="prev">‹</button><div><b>${fl(d)}</b><small>Jour ${IDX[k]+1} / ${DAYS.length}${k<="2027-01-03"?" · vacances":""}</small></div><button data-a="next">›</button></div>
+${b?`<div class="ban">${b}</div>`:""}
+<div class="card col"><div class="qt"><span>Objectif du jour</span><b>${nf(qq)} page${qq>1?"s":""}</b></div>
+<label>Pages apprises aujourd’hui</label><div class="st"><button data-a="m">−</button><input id="ip" type="number" inputmode="decimal" step="0.5" min="0" data-f="p" value="${v(e.p)}"><button data-a="pl">+</button></div>
+<button class="ghost" data-a="ok" style="margin-top:8px;width:100%">Objectif atteint</button>
+<div class="g3"><div><label>Min / page</label><input type="number" inputmode="decimal" data-f="m" value="${v(e.m)}"></div><div><label>Erreurs sabqi / page</label><input type="number" inputmode="decimal" step="0.5" data-f="r" value="${v(e.r)}"></div><div><label>Sommeil (h)</label><input type="number" inputmode="decimal" step="0.5" data-f="s" value="${v(e.s)}"></div></div></div>
+${L.map((t,i)=>`<button class="chk ${c[i]?"on":""}" data-c="${i}"><i>${c[i]?"✓":""}</i>${t}</button>`).join("")}
+<div id="st" style="margin-top:10px">${stat()}</div>
+<button class="ghost" data-a="now" style="width:100%">Revenir à aujourd’hui</button>`}
+function chart(){const x=i=>40+i*540/194,y=v=>270-v*250/604;let g="";
+for(let v=0;v<=600;v+=100)g+=`<line class="gl" x1="40" x2="580" y1="${y(v)}" y2="${y(v)}"/><text class="ax" x="34" y="${y(v)+3}" text-anchor="end">${v}</text>`;
+DAYS.forEach((k,i)=>{if(k.endsWith("-01"))g+=`<line class="gl" x1="${x(i)}" x2="${x(i)}" y1="20" y2="270"/><text class="ax" x="${x(i)}" y="286" text-anchor="middle">${MO[+k.slice(5,7)-1]}</text>`});
+const pl=(f,st)=>`<polyline fill="none" ${st} points="${DAYS.map((k,i)=>x(i)+","+y(f(k))).join(" ")}"/>`;
+let last=-1;DAYS.forEach((k,i)=>{if(S.log[k]&&S.log[k].p!=null&&i<=IDX[clamp()])last=i});
+let rp="";if(last>=0){let s=0;rp=DAYS.slice(0,last+1).map((k,i)=>{s+=P(i);return x(i)+","+y(s)}).join(" ");rp=`<polyline fill="none" style="stroke:var(--ok);stroke-width:3" points="${rp}"/>`}
+return`<svg viewBox="0 0 600 300">${g}${pl(k=>CT[k],'style="stroke:var(--gold);stroke-width:2.5"')}${pl(se,'style="stroke:var(--red);stroke-width:1.8;stroke-dasharray:5 4"')}${rp}</svg>`}
+function suivi(){const n=clamp(),i=IDX[n],r=R(n),T=CT[n],v=V(n,r),left=DAYS.length-1-i;
+let rows="";DAYS.forEach(k=>{const d=pr(k);if((d.getDay()==0&&k<="2027-06-27")||k==KE){const done=k<=n,rr=R(k),vv=V(k,rr);rows+=`<tr><td>${fl(d)}</td><td><b>${CT[k]}</b></td><td>${se(k)}</td><td>${done?nf(rr):"—"}</td><td>${done?`<span class="card ${vv}" style="display:inline-flex;padding:0;border:0;background:none"><span class="dot"></span></span>`:""}</td></tr>`}});
+return`<div class="card ${v}"><span class="dot"></span><div><b>Réel ${nf(r)} / cible ${T} · ${VL[v]}</b><small>seuil rouge ${se(n)} · ${left} jours restants</small></div></div>
+<div class="gr"><div><b>${nf(r/604*100)} %</b><small>du Coran</small></div><div><b>${nf(r/20)}</b><small>juz parcourus</small></div><div><b>${left?nf(Math.max(0,604-r)/left):"—"}</b><small>pages / jour requises</small></div></div>
+${chart()}<p class="ax" style="margin:4px 2px">Doré : cible · rouge pointillé : seuil · vert : ton réel.</p>
+<div class="h">DIMANCHES ET CONTRÔLES</div><div class="sc"><table><tr><th>Date</th><th>Cible</th><th>Seuil</th><th>Réel</th><th></th></tr>${rows}</table></div>
+<div class="h">SAUVEGARDE</div><div class="card col"><small>Tes données restent sur cet appareil. Exporte-les de temps en temps pour garder une copie.</small><textarea id="bk" rows="3"></textarea><div><button class="btn" data-a="exp">Exporter</button><button class="btn" data-a="imp">Importer</button></div></div>`}
+function meth(){const L=l=>"<ul>"+l.map(x=>"<li>"+x+"</li>").join("")+"</ul>";
+return`<details open><summary>Apprendre une page · 35 min</summary>${L(["<b>La veille :</b> pré-écoute 5 à 10 fois (conduite, salle, trajets).","<b>Écoute</b> complète, 2 min, le doigt sur les lignes.","<b>Découpe</b> en 3 blocs d’environ 5 lignes, coupés à la fin d’un verset.","<b>Chaque bloc (≈ 7 min) :</b> 5 lectures à voix haute + 30 s de traduction, puis récitation de mémoire. Blocage de plus de 3 s : regarde, reprends le verset depuis son début. <b>Sortie : 3 récitations d’affilée sans faute.</b>","<b>Enchaîne</b> 1+2 puis 1+2+3, 2 fois sans faute chacun.","<b>Page entière :</b> 2 fois sans faute. Note les versets qui ressemblent à d’autres.","<b>Test différé :</b> après ta 2e page, récite la 1re de mémoire.","<b>Erreur =</b> hésitation de plus de 3 s, confusion de verset, mot faux ou manquant, reprise."])}</details>
+<details><summary>Réviser pour ne rien oublier</summary>${L(["<b>Ancrage du soir :</b> 5 min avant de dormir, mushaf fermé.","<b>Sabqi :</b> chaque page pendant 7 jours. Matin : jours 1 à 3. Soir : jours 4 à 7.","<b>Validation :</b> 7 jours à ≤ 2 erreurs. 3 erreurs : 3 jours de plus. 4 erreurs ou plus : 7 jours de plus.","<b>Manzil :</b> pages validées ÷ 30 par jour, en boucle. Une page à 4 erreurs ou plus retourne 7 jours en sabqi."])}</details>
+<details><summary>Règles d’or</summary>${L(["Sabqi avant le nouveau. Moyenne au-dessus de 3 erreurs par page : demi-page le lendemain.","Boucle de manzil au-delà de 30 jours : stop aux pages nouvelles.","Jours chargés : sacrifie la demi-page du soir, puis un manzil raccourci. Jamais le sabqi ni l’ancrage.","Dimanche : test hebdomadaire (≥ 17 pages, ≤ 2 erreurs par page). Deux semaines orange d’affilée : plan réaliste."])}</details>
+<details><summary>Journée type</summary>${L(["<b>École (dès le 4 janv.) :</b> 5 h 00 – 6 h 30 : 2 pages + sabqi 20 min. Soir (1 h) : demi-page 15 min, manzil 30 min, ancrage 10 min, pré-écoute 5 min. Coucher 21 h 30, sommeil ≥ 7 h 30.","<b>Vacances :</b> matin 2 pages + sabqi · après-midi 2 pages · soir manzil + ancrage.","<b>Week-end :</b> samedi 5 pages, dimanche 4 pages + test hebdomadaire."])}</details>
+<details><summary>Plan réaliste (si un seuil rouge tombe)</summary>${L(["1 page en semaine, 2 le samedi, 0 à 1 le dimanche : ≈ 8 pages par semaine, ≈ 11 juz au 1er juillet.","Plan maximal : moins de 5 % de chances d’atteindre 604 pages (confiance moyenne). Les contrôles servent à ajuster tôt."])}</details>`}
+function render(){document.querySelectorAll("nav.t button").forEach(b=>b.classList.toggle("on",+b.dataset.t==tab));$("#v").innerHTML=[today,suivi,meth][tab]();window.scrollTo(0,0)}
+function setF(f,val){const x=S.log[cur]||(S.log[cur]={});if(val===""||isNaN(+val))delete x[f];else x[f]=+val;put(cur);$("#st").innerHTML=stat()}
+document.addEventListener("input",e=>{const f=e.target.dataset&&e.target.dataset.f;if(f&&tab==0)setF(f,e.target.value)});
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const t=b.dataset;
+if(t.t!=null){tab=+t.t;render();return}
+if(t.c!=null){const x=S.log[cur]||(S.log[cur]={});x.c=x.c||[0,0,0,0,0];x.c[+t.c]^=1;put(cur);render();return}
+const a=t.a;if(!a)return;
+if(a=="prev"||a=="next"){const i=IDX[cur]+(a=="next"?1:-1);if(i>=0&&i<DAYS.length){cur=DAYS[i];render()}}
+else if(a=="now"){cur=clamp();render()}
+else if(a=="m"||a=="pl"||a=="ok"){const x=S.log[cur]||{},v=a=="ok"?q(pr(cur)):Math.max(0,(+x.p||0)+(a=="pl"?.5:-.5));$("#ip").value=v;setF("p",String(v))}
+else if(a=="exp")$("#bk").value=JSON.stringify(S);
+else if(a=="imp"){try{const o=JSON.parse($("#bk").value);if(o&&o.log){S=o;save();for(const k in S.log)if(col)col.doc(dk(k)).set(S.log[k]).catch(()=>{});render()}}catch(_){$("#bk").value="Format invalide."}}});
+render();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
